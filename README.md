@@ -3,19 +3,7 @@
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- I’m a Computer Science student learning software development and improving my skills gradually.
-- I began actively working on GitHub from 2025 and have been improving consistently since then.
-- **Currently working on:**
-- C++ and problem solving
-- Backend development
-- Git, GitHub, and real-world development
-- **What I believe:**
-- I believe in learning through projects, learning from errors, and improving consistently.
-- **What I want to achieve:**
-- Become a skilled developer
-- Contribute to real-world projects
-- Develop meaningful projects
-- Open to learning and improving.
+- just a cs student who loves open source contrubution
 
 
 ## 🛠️ Languages & Tools
